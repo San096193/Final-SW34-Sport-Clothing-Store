@@ -1,0 +1,607 @@
+*{
+    margin: 0;
+    padding: 0;
+    scroll-behavior: smooth;
+    box-sizing: border-box;
+    
+}
+.body{
+    height: 100vh;
+}
+.container{
+    width: 100%;
+    height: auto;
+    background-color: #000000d7;
+    margin: auto;
+
+    align-items: center;
+
+}
+nav{
+    background-color: rgb(41, 40, 40);
+    box-shadow: 3px 3px 5px color(0 0red 0 0.1);
+
+}
+nav ul{
+ width: 100%;
+ list-style: none;
+ display: flex;
+ justify-content: center;
+ align-items: center;
+}
+nav a{
+    height: 100%;
+    padding: 0 10px;
+    text-decoration: none;
+    display: flex;
+    align-items: center;
+    color: white;
+}
+nav a:hover{
+    background-color: black;
+}
+nav li{
+    height: 50px;
+}
+.sidebar{
+    position: fixed;
+    top: 0;
+    right: 0;
+    height: 100vh;
+    width: 250px;
+    z-index: 999;
+    backdrop-filter: blur(10px);
+    background-color: rgba(17, 17, 17, 0.508);
+    box-shadow: -10px 0 10px rgba(0, 0, 0, 0.1);
+    display: none;
+    flex-direction: column;
+    align-items: flex-start;
+    justify-content: flex-start;
+    
+}
+nav li:first-child{
+    margin-right: 200px;
+}
+
+.sidebar li{
+    width: 100%;
+}
+.sidebar a{
+    width: 100%;
+    
+}
+.menu-button{
+    display: none;
+}
+.picture{
+    width: 100%;
+    height: 400px;
+    background-color: rgb(255, 255, 255);
+}
+.picture img{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}   
+.eng-khmer ul{
+    list-style: none;
+    display: flex;
+    align-items: center;
+    height: 100%;
+    font-size: 20px;
+}
+.eng-khmer a{
+    text-decoration: none;
+    color: rgb(255, 255, 255);
+    padding: 0 10px;
+    display: block;
+    transition: 0.3s;
+}
+.eng-khmer a:hover{
+    transition: 0.3s;
+    display: flex;
+}
+h1{
+    font-size: 40px;
+    color: rgb(255, 255, 255);
+    border-radius: 5px;
+    width: 80%;
+    margin: auto;
+
+}
+.category-box{
+    background-color: rgba(64, 104, 112, 0.703);
+    width: 130px;
+    height: auto;
+    border-radius: 10px;
+    box-shadow: 1px 1px 10px rgb(16, 15, 15);
+    margin: 20px;  
+    position: fixed;
+    margin-bottom: 40%;
+    margin-right: 70%;
+ 
+}
+.category-box h1{
+    /* background-color: rgba(0, 0, 0, 0.855); */
+    text-align: center;
+    font-size: 20px;
+      
+}
+.category-box a{
+    text-align: center;
+    display: block;
+    margin: 10px;
+    color: white;
+    font-size:15px;   
+    text-decoration: none;
+}
+.category-box li{
+    list-style: none;
+    transition: 0.3s;
+   
+}
+.category-box li:hover a{
+   transition: 0.3s;
+    color: rgb(232, 11, 11);
+    background-color: rgba(107, 103, 103, 0.433);
+    border-radius: 20px;
+   
+}
+.category-and-product-section{
+   display: flex;
+   flex-wrap: wrap;
+   justify-content: space-between;
+   width: 100%;
+}
+.product-item{
+    border-radius: 10px;
+    background-color: rgb(177, 177, 177);
+    width: 80%;
+    height: auto;
+    box-shadow: 1px 1px 10px black;
+    padding: 40px;
+   margin: auto;
+}
+
+.text{
+    width: 100%;
+    height: 70px;
+    background-color: white;
+    border-radius: 20px;
+    margin-bottom: 20px;
+}
+.box{
+    width: 99%;
+    height: auto;
+    /* background-color: black; */
+    display: flex;
+
+    justify-content: space-between;
+    margin: auto;
+}       
+.box-image{
+    width: 270px;
+    height: auto;
+    background-color: rgb(255, 255, 255);
+    border-radius: 10px;
+    transition: 0.3s;
+    display: block;
+   box-shadow: 0px 0px 10px black;
+    
+}
+.box-image:hover{
+    transition: 0.3s;
+    transform: scale(1.1);
+    z-index: 2;
+}
+.image{
+    text-align: center;
+    
+}
+.image h1{
+
+  background-color: green;
+    font-size: 10px;
+    width: 30%;
+    margin-bottom: 10px;
+    height: 20px;
+ 
+}
+
+.image h1:hover{
+    color: rgb(151, 145, 145);
+    background-color: black;
+    transform: scale(0.9);
+  z-index: calc(2);
+}
+
+
+.go-up{
+    width: 100%;
+    height: 50px;
+    background-color: rgb(178, 178, 178);
+    text-align: center;
+    margin-top: 20px;
+    margin-bottom: 20px;
+    border-radius: 10px;
+    font-size: 20px;
+    
+}
+.go-up a{
+    text-decoration: none;
+    color: rgb(0, 0, 0);
+    line-height: 50px;
+}
+.other-box{
+    width: 80%;
+    height: 200px;
+    background-color: rgba(0, 0, 0, 0);
+    margin-top: 20px;
+    display: flex;
+    padding: 20px;
+    margin: auto;
+    
+}
+.text-box{
+    width: 25%;
+    height: auto;
+    background-color: rgba(255, 0, 0, 0);
+    
+  
+  
+}
+.other-box h1{
+    font-size: 20px;
+    margin-bottom: 10px;
+    color: rgb(255, 255, 255);      
+    
+   
+}
+.other-box h4{
+    font-size: 13px;
+    color: rgb(255, 255, 255);
+    line-height: 25px;
+
+
+}
+.contact-container{
+
+    width: 70%;
+    height: auto;
+    background-color: rgb(79, 79, 79);
+    margin: auto;
+    box-shadow: 0 5px 10px black;
+    border-radius: 5px;
+    padding: 20px;
+  
+}
+.myimage{
+    width: 96%; 
+    height:auto;
+    background-color: rgb(28, 26, 26);
+    padding: 20px;
+    display: flex;
+    justify-content: space-between;
+    border-radius: 10px;
+    
+}   
+.me{
+    width: 20%;
+    height: auto;
+    background-color: rgba(11, 29, 29, 0);
+    border-radius: 10px;
+    box-shadow: 5px 10px 20px black;
+    
+}
+.contact-text{
+    width: 79%;
+    height: auto;
+    background-color: rgba(255, 0, 0, 0);
+    color: white ;
+    margin: auto;
+}
+.contact-logo img:hover{
+    transform: scale(1.1);
+    box-shadow: 0 10px 10px color black;
+
+}
+.image h2{
+    font-size: 15px;
+    text-align:center  ;
+}
+.image p{
+    font-size: 15px;
+    text-align: center;
+}
+/* font */
+@font-face {
+    font-family: 'FuturaCyrillicMedium';
+    src: url(font/FuturaCyrillicMedium.ttf);
+}
+.menu a{
+    font-family: 'FuturaCyrillicMedium';
+}
+@font-face {
+    font-family: 'FuturaCyrillicMedium';
+    src: url(font/FuturaCyrillicMedium.ttf);
+}
+h1{
+    font-family: 'FuturaCyrillicMedium';
+}
+@font-face {
+    font-family: 'roboto';
+    src: url(font/RobotoCondensed-Italic-VariableFont_wght.ttf);
+}
+h2{
+    font-family: 'FuturaCyrillicMedium';
+}
+@font-face {
+    font-family: 'roboto';
+    src: url(font/RobotoCondensed-Italic-VariableFont_wght.ttf);
+}
+p{
+    font-family: 'FuturaCyrillicMedium';
+}
+@font-face {
+    font-family: 'koulen';
+    src: url(font/Koulen-Regular.ttf);
+}
+.menu ul li a{
+    font-family: 'koulen';
+}
+@font-face {
+    font-family: 'koulen';
+    src: url(font/Koulen-Regular.ttf);
+}
+.category-box ul li a{
+    font-family: 'koulen';
+}
+@font-face {
+    font-family: 'koulen';
+    src: url(font/Koulen-Regular.ttf);
+}
+.category-box h1{
+     font-family: "Moul", serif;
+}
+@font-face {
+    font-family: 'koulen';
+    src: url(font/Koulen-Regular.ttf);
+}
+.text-box h1{
+    font-family: 'koulen';
+}
+@font-face {
+    font-family: 'koulen';
+    src: url(font/Koulen-Regular.ttf);
+}
+.text-box h4{
+    font-family: "Siemreap", sans-serif;
+}
+@font-face {
+    font-family: 'koulen';
+    src: url(font/Koulen-Regular.ttf);
+}
+.go-up{
+    font-family: "Siemreap", sans-serif;
+}
+
+@font-face {
+    font-family: 'koulen';
+    src: url(font/Koulen-Regular.ttf);
+}
+.image h1{
+    font-family: "Siemreap", sans-serif;
+}
+@font-face {
+    font-family: 'koulen';
+    src: url(font/Koulen-Regular.ttf);
+}
+.image h2{
+    font-family: "Siemreap", sans-serif;
+}
+@font-face {
+    font-family: 'koulen';
+    src: url(font/Koulen-Regular.ttf);
+}
+.image p{
+    font-family: "Siemreap", sans-serif;
+}
+@font-face {
+    font-family: 'koulen';
+    src: url(font/Koulen-Regular.ttf);
+}
+.text h1{
+    font-family: "koulen";
+}
+@font-face {
+    font-family: 'koulen';
+    src: url(font/Koulen-Regular.ttf);
+}
+nav a{
+    font-family: "koulen";
+}
+@font-face {
+    font-family: 'koulen';
+    src: url(font/Koulen-Regular.ttf);
+}
+.contact-container h1 {
+    font-family: "koulen";
+}
+@font-face {
+    font-family: 'koulen';
+    src: url(font/Koulen-Regular.ttf);
+}
+
+.copyright p{
+    font-family: "Siemreap", sans-serif;
+    font-size: 10px;
+}
+.contact-text h2 {
+    font-family: "Siemreap", sans-serif;
+  
+}
+.contact-text p {
+    font-family: "Siemreap", sans-serif;
+  
+}
+@media (max-width: 481px){
+    .menu-button{
+        display: block;
+    }
+    .hideOnMobile{
+        display: none;
+    }
+    .container{
+        width: 100%;
+        height: auto;
+    }
+
+    .picture{
+        height: auto;
+    }
+    .picture img{
+        height: auto;
+    }
+    .product-item{
+        width: 100%;
+        height: auto;
+    }
+    .box{
+        flex-wrap: wrap;
+        justify-content: space-between;
+       
+    }
+
+    .box-image{
+        margin-bottom: 13px;
+        width: 100%;
+      
+     
+    }
+        .category-box{
+        width: 60px;
+        position: fixed;
+        margin: auto;
+        margin-bottom: 20px;
+    }
+    .category-box h1{
+        font-size: 10px;
+    }
+    .category-box a{
+        font-size:10px;   
+       
+    } 
+     .other-box{
+        flex-wrap: wrap;
+        height: auto;
+    }
+    .text-box{
+        width: 100%;
+        height: auto;
+        
+    }
+        .box-image{
+        width: 100%;
+    }
+      .myimage{
+        width: 100%;
+        height: auto;
+            flex-direction: column;
+    }       
+    .contact-text{
+        width: 100%;
+        height: auto;
+    }
+   .me{
+    width: 50%;
+    height: auto;
+    margin:auto;
+   }
+    .contact-container{
+        width: 100%;
+        height: auto;
+    }
+  
+}
+@media (min-width: 481px) and (max-width: 1279px){
+ 
+    .container{ 
+        width: 100%;
+        height: max-content;
+    }
+ 
+    .product-item{
+        width: 90%;
+        height: auto;
+    }
+    .box{
+        flex-wrap: wrap;
+        justify-content: space-between;
+       
+    }
+    .box-image{
+        margin-bottom: 13px;
+        width: 49%;
+      
+     
+    }
+       .category-box{
+        width: 100px;
+        position: fixed;
+        margin: auto;
+        margin-bottom: 20px;
+    }
+    .category-box h1{
+        font-size: 20px;
+    }
+    .category-box a{
+        font-size:15px;   
+
+    }
+        .other-box{
+        flex-wrap: wrap;
+        height: 488px;
+        justify-content: space-between;
+        
+       
+    }
+    .text-box{
+        width: 40%;
+        height: auto;
+       
+    }
+
+    .contact-container{
+        width: 100%;
+        height: auto;
+    }
+    .myimage{
+        width: 100%;
+        height: auto;
+    }
+    .contact-text{
+        width: 60%;
+        height: auto;
+    }
+   .me{
+    width: 35%;
+    height: auto;
+   }
+}
+@media (min-width: 1280px) and (max-width: 1366px){
+    .box-image{
+        width: 24%;
+    }
+      .myimage{
+        width: 100%;
+        height: auto;
+    }
+    .contact-text{
+        width: 60%;
+        height: auto;
+    }
+   .me{
+    width: 35%;
+    height: auto;
+   }
+}

@@ -1,0 +1,524 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+  
+</head>
+<body>    
+    <!-- container -->
+      <div class="container">
+<!-- navbar -->
+        <nav>
+            <ul class="sidebar">
+              <li><a href="index.html" onclick=hideSidebar()><svg xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="0 -960 960 960" width="24px" fill="#e3e3e3"><path d="m256-200-56-56 224-224-224-224 56-56 224 224 224-224 56 56-224 224 224 224-56 56-224-224-224 224Z"/></svg></a></li>
+              <li><a href="index.html">Home</a></li>
+              <li><a href="basketball.html">Basketball</a></li>
+              <li><a href="volleyball.html">Volleyball</a></li>
+              <li><a href="football.html">Football</a></li>
+              <li><a href="Contact.html">Contact</a></li>
+              <li><a href="Khmer.html"><img src="pic/cambodia.png" alt="" width="50px"></a></li>
+              <li><a href="index.html"><img src="pic/america.png" alt="" width="50px"></a></li>
+              
+            </ul>
+            <ul>
+              <li><a href="Khmer.html"><img src="pic/logo.png" alt="" width="50px"></a></li>
+              <li class="hideOnMobile"><a href="index.html">Home</a></li>
+              <li class="hideOnMobile"><a href="basketball.html">Basketball</a></li>
+              <li class="hideOnMobile"><a href="volleyball.html">Volleyball</a></li>
+              <li class="hideOnMobile"><a href="football.html">Football</a></li>
+              <li class="hideOnMobile"><a href="Contact.html">Contact</a></li>
+              <li class="hideOnMobile"><a href="Khmer.html"><img src="pic/cambodia.png" alt="" width="50px"></a></li>
+              <li class="hideOnMobile"><a href="index.html"><img src="pic/america.png" alt="" width="50px"></a></li>
+              <li class="menu-button"><a href="#" onclick=showSidebar()><svg xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="0 -960 960 960" width="24px" fill="#e3e3e3"><path d="M120-240v-80h720v80H120Zm0-200v-80h720v80H120Zm0-200v-80h720v80H120Z"/></svg></a></li>
+              
+            </ul>
+
+        </nav>
+        <script>
+          function showSidebar(){
+            const sidebar = document.querySelector('.sidebar')
+            sidebar.style.display = 'flex'
+          }
+          function hideSidebar(){
+             const sidebar = document.querySelector('.sidebar')
+            sidebar.style.display = 'none'
+          }
+        </script>
+    <!-- picture -->
+    <div class="picture">
+        <img src="pic/slide 1.png" >
+    </div>
+  
+    <div class="category-box">
+         <ul>
+            <h1>Categories</h1>
+           <li><a href="#clothing">Clothing</a></li>
+           <li><a href="#shoes">Shoes</a></li>
+           <li><a href="#accessories">Accessories</a></li>
+        </ul>
+        </div> 
+    <!-- box item -->
+    <div class="category-and-product-section">
+        
+           
+        <!-- product-box -->
+        
+        <div class="product-item">
+          <!-- this our product -->
+           <div class="text">
+            <a name="clothing"></a><h1 style="color: black;text-align: center;">Clothing</h1>
+           </div>
+          <!-- 4 box -->
+      <div class="box">    
+        <div class="box-image">
+          <div class="image">
+          <img src="pic/basketball shirt/shirt1.png" width="200px" >
+                   <p style="color: black;">Los Angeles Lakers Nike Icon Swingman Jersey - Custom - Unisex  </p>    
+                 <h2 style="color: red;">Price 124$</h2>
+                <h1>Buy Now </h1>
+          
+        </div>
+         </div>
+         
+         <div class="box-image">
+          
+          <div class="image">
+          <img src="pic/basketball shirt/shirt2.png" width="200px"  >
+             <p style="color: black;">Los Angeles Lakers Nike Icon Swingman Jersey - Custom - Unisex  </p>    
+          <h2 style="color: red;">Price 124$</h2>
+          <h1>Buy Now </h1>
+        </div>
+         </div>
+         
+         <div class="box-image">
+          <div class="image">
+          <img src="pic/basketball shirt/shirt3.png" width="200px" >
+                 <p style="color: black;">Golden State Warriors Jordan NBA Statement Edition  - Mens  </p>     
+                 <h2 style="color: red;">Price 124$</h2>
+                <h1>Buy Now </h1>
+        </div>
+         </div>
+         
+         <div class="box-image">
+          <div class="image">
+          <img src="pic/basketball shirt/shirt4.png" width="200px" >
+             <p style="color: black;">Buck Nike Association Swingman Jersey - Custom </p>      
+                 <h2 style="color: red;">Price 100$</h2>
+                <h1>Buy Now </h1>
+        </div>
+         </div>
+          </div> 
+          <br>
+          <!-- 4 box -->
+      <div class="box">    
+        <div class="box-image">
+          <div class="image">
+          <img src="pic/basketball shirt/shirt5.png" width="200px" >
+                           <p style="color: black;">Boston Celtics Nike Association Swingman Jersey - Custom </p>      
+                 <h2 style="color: red;">Price 130$</h2>
+                <h1>Buy Now </h1>
+          
+        </div>
+         </div>
+         
+         <div class="box-image">
+          
+          <div class="image">
+          <img src="pic/basketball shirt/shirt6.png" width="200px"  >
+           <p style="color: black;">Memphis Grizzlies Nike Classic Edition Jersey - Black - Ja Morant </p>      
+          <h2 style="color: red;">Price 30$</h2>
+          <h1>Buy Now </h1>
+        </div>
+         </div>
+         
+         <div class="box-image">
+          <div class="image">
+          <img src="pic/basketball shirt/shirt7.png" width="200px" >
+            <p style="color: black;">USA Knick Nike  Swingman Jersey - Custom </p>          
+                 <h2 style="color: red;">Price 30$</h2>
+                <h1>Buy Now </h1>
+        </div>
+         </div>
+         
+         <div class="box-image">
+          <div class="image">
+          <img src="pic/basketball shirt/shirt8.png" width="200px" >
+                  <p style="color: black;">Boston Celtics Nike Association Swingman Jersey - Custom </p>  
+                 <h2 style="color: red;">Price 70$</h2>
+                <h1>Buy Now </h1>
+        </div>
+         </div>
+          </div> 
+          <br>
+          <!-- 4 box -->
+      <div class="box">    
+        <div class="box-image">
+          <div class="image">
+          <img src="pic/basketball shirt/shirt9.png" width="200px" >
+                  <p style="color: black;">Buck Nike Association Swingman Jersey - Custom </p>  
+                 <h2 style="color: red;">Price 30$</h2>
+                <h1>Buy Now </h1>
+          
+        </div>
+         </div>
+         
+         <div class="box-image">
+          
+          <div class="image">
+          <img src="pic/basketball shirt/shirt10.png" width="200px"  >
+            <p style="color: black;">Los Angeles Lakers Jordan Brand Statement Edition Jersey </p>  
+          <h2 style="color: red;">Price 34$</h2>
+          <h1>Buy Now </h1>
+        </div>
+         </div>
+         
+         <div class="box-image">
+          <div class="image">
+          <img src="pic/basketball shirt/shirt11.png" width="200px" >
+               <p style="color: black;">Phoenix Suns Nike Icon Swingman Jersey - Custom - Unisex </p>     
+                 <h2 style="color: red;">Price 130$</h2>
+                <h1>Buy Now </h1>
+        </div>
+         </div>
+         
+         <div class="box-image">
+          <div class="image">
+          <img src="pic/basketball shirt/shirt12.png" width="200px" >
+                <p style="color: black;">Golden State Warriors Nike Icon Swingman Jersey - Custom - Youth </p>     
+                 <h2 style="color: red;">Price 100$</h2>
+                <h1>Buy Now </h1>
+        </div>
+         </div>
+          </div>
+
+          <!-- shoes -->
+          <br> 
+           <div class="text">
+            <a name="shoes"></a><h1 style="color: black;text-align: center;">Shoes</h1>
+           </div>
+          <!-- volleyball shoes -->
+          <!-- 4 box -->
+      <div class="box">    
+        <div class="box-image">
+          <div class="image">
+          <img src="pic/Volleyball/shoes1.png" width="200px" >
+                 <p style="color: black;">Nike volleyball boot Gt60</p>   
+                 <h2 style="color: red;">Price 259,99$</h2>
+                <h1>Buy Now </h1>
+          
+        </div>
+         </div>
+         
+         <div class="box-image">
+          
+          <div class="image">
+          <img src="pic/Volleyball/shoes2.png" width="200px"  >
+        <p style="color: black;">Mizuno Volleyball boot F1</p> 
+          <h2 style="color: red;">Price 125$</h2>
+          <h1>Buy Now </h1>
+        </div>
+         </div>
+         
+         <div class="box-image">
+          <div class="image">
+          <img src="pic/Volleyball/shoes3.png" width="200px" >
+                 <p style="color: black;">Nike volleyball boot Gt60 brown</p>   
+                 <h2 style="color: red;">Price 249.99$</h2>
+                <h1>Buy Now </h1>
+        </div>
+         </div>
+         
+         <div class="box-image">
+          <div class="image">
+          <img src="pic/Volleyball/shoes4.png" width="200px" >
+                 <p style="color: black;">Nike volleyball boot Gt60 Black</p>   
+                 <h2 style="color: red;">Price 299.99$</h2>
+                <h1>Buy Now </h1>
+        </div>
+         </div>
+          </div> 
+          <br>
+          <!-- 4 box -->
+      <div class="box">    
+        <div class="box-image">
+          <div class="image">
+          <img src="pic/Volleyball/shoes5.png" width="200px" >
+                   <p style="color: black;">Nike volleyball boot Gt60 White</p>  
+                 <h2 style="color: red;">Price 399.99$</h2>
+                <h1>Buy Now </h1>
+          
+        </div>
+         </div>
+         
+         <div class="box-image">
+           <div class="image">
+             <img src="pic/Volleyball/shoes6.png" width="200px"  >
+             <p style="color: black;">Mizuno Volleyball boot F5</p> 
+          <h2 style="color: red;">Price 100$</h2>
+          <h1>Buy Now </h1>
+        </div>
+         </div>
+         
+         <div class="box-image">
+          <div class="image">
+          <img src="pic/Volleyball/shoes7.png" width="200px" >
+              <p style="color: black;">Mizuno Volleyball boot F6</p>  
+                 <h2 style="color: red;">Price 200$</h2>
+                <h1>Buy Now </h1>
+        </div>
+         </div>
+         
+         <div class="box-image">
+          <div class="image">
+          <img src="pic/Volleyball/shoes8.png" width="200px" >
+            <p style="color: black;">Mizuno Volleyball boot F6 Pink</p>    
+                 <h2 style="color: red;">Price 125$</h2>
+                <h1>Buy Now </h1>
+        </div>
+         </div>
+          </div> 
+          <br>
+          <!-- 4 box -->
+      <div class="box">    
+        <div class="box-image">
+          <div class="image">
+          <img src="pic/Volleyball/shoes9.png" width="200px" >
+              <p style="color: black;">Mizuno Volleyball boot F6 Pink Limited Edition   </p> 
+               
+                 <h2 style="color: red;">Price 599.99$</h2>
+                <h1>Buy Now </h1>
+          
+        </div>
+         </div>
+         
+         <div class="box-image">
+          
+          <div class="image">
+          <img src="pic/Volleyball/shoes10.png" width="200px"  >
+            <p style="color: black;">Men's Under Armour Curry Flow 9 Basketball Shoes  </p> 
+          <h2 style="color: red;">Price $</h2>
+          <h1>Buy Now </h1>
+        </div>
+         </div>
+         
+         <div class="box-image">
+          <div class="image">
+          <img src="pic/Volleyball/shoes11.png" width="200px" >
+                <p style="color: black;">Men's Under Armour Curry Flow 9 Basketball Shoes Blue </p> 
+                 <h2 style="color: red;">Price 100$</h2>
+                <h1>Buy Now </h1>
+        </div>
+         </div>
+         
+         <div class="box-image">
+          <div class="image">
+          <img src="pic/Volleyball/shoes12.png" width="200px" >
+               <p style="color: black;">Men's Under Armour Curry Flow 9 Basketball Shoes Black </p>  
+                 <h2 style="color: red;">Price 30$</h2>
+                <h1>Buy Now </h1>
+        </div>
+         </div>
+          </div> 
+
+          <!--football Accessories -->
+          <br>
+           <div class="text">
+           <a name="accessories"></a> <h1 style="color: black;text-align: center;">Accessories</h1>
+           </div>
+     
+          <!--basketball accessories -->
+          <!-- 4 box -->
+      <div class="box">    
+        <div class="box-image">
+          <div class="image">
+          <img src="pic/basketball shirt/ball1.png" width="200px" >
+           <p style="color: black;">NBA Wilson NBA Forge Pro UV Basketball - Size 7 </p>
+                 <h2 style="color: red;">Price 83$</h2>
+                <h1>Buy Now </h1>
+          
+        </div>
+         </div>
+         
+         <div class="box-image">
+          
+          <div class="image">
+          <img src="pic/basketball shirt/ball2.png" width="200px"  >
+           <p style="color: black;">NBA Wilson NBA Forge Plus Eco Basketball - Size 7 Ball </p>
+          <h2 style="color: red;">Price 59$</h2>
+          <h1>Buy Now </h1>
+        </div>
+         </div>
+         
+         <div class="box-image">
+          <div class="image">
+          <img src="pic/basketball shirt/ball3.png" width="200px" >
+              <p style="color: black;">NBA Wilson NBA Drv Plus Dazzle Basketball </p>  
+                 <h2 style="color: red;">Price 29$</h2>
+                <h1>Buy Now </h1>
+        </div>
+         </div>
+         
+         <div class="box-image">
+          <div class="image">
+          <img src="pic/basketball shirt/ball4.png" width="200px" >
+           <p style="color: black;">Chicago Bulls Wilson NBA Dribbler - Super Mini </p>
+                 <h2 style="color: red;">Price 8$</h2>
+                <h1>Buy Now </h1>
+        </div>
+         </div>
+          </div> 
+          <br>
+          <!-- 4 box -->
+      <div class="box">    
+        <div class="box-image">
+          <div class="image">
+          <img src="pic/basketball shirt/bag1.png" width="200px" >
+               <p style="color: black;">Los Angeles Lakers Nike NBA Brasilla 2.0 Backpack </p>  
+                 <h2 style="color: red;">Price 59$</h2>
+                <h1>Buy Now </h1>
+          
+        </div>
+         </div>
+         
+         <div class="box-image">
+          
+          <div class="image">
+          <img src="pic/basketball shirt/bag2.png" width="200px"  >
+             <p style="color: black;">Golden State Warriors Team Backpack </p>
+          <h2 style="color: red;">Price 46$</h2>
+          <h1>Buy Now </h1>
+        </div>
+         </div>
+         
+         <div class="box-image">
+          <div class="image">
+          <img src="pic/basketball shirt/bag3.png" width="200px" style="margin-top: 30px;" >
+                <p style="color: black;"> Los Angeles Lakers Team Backpack </p>
+                 <h2 style="color: red;">Price 46$</h2>
+                <h1>Buy Now </h1>
+        </div>
+         </div>
+         
+         <div class="box-image">
+          <div class="image">
+          <img src="pic/basketball shirt/bag4.png" width="200px" >
+                <p style="color: black;">Chicago Bulls Nike NBA Brasilla 2.0 Backpack </p>
+                 <h2 style="color: red;">Price 57$</h2>
+                <h1>Buy Now </h1>
+        </div>
+         </div>
+          </div> 
+          <br>
+          <!-- 4 box -->
+      <div class="box">    
+        <div class="box-image">
+          <div class="image">
+          <img src="pic/basketball shirt/cap1.png" width="200px" >
+                <p style="color: black;">Chicago Bulls New Era 2025 Statement Edition </p> 
+                 <h2 style="color: red;">Price 48$</h2>
+                <h1>Buy Now </h1>
+          
+        </div>
+         </div>
+         
+         <div class="box-image">
+          
+          <div class="image">
+          <img src="pic/basketball shirt/cap2.png" width="200px"  style="margin-top: 29.99px;"  >
+           <p style="color: black;">Los Angeles Lakers Snapback Cap </p>
+          <h2 style="color: red;">Price 23$</h2>
+          <h1>Buy Now </h1>
+        </div>
+         </div>
+         
+         <div class="box-image">
+          <div class="image">
+          <img src="pic/basketball shirt/cap3.png" width="200px" >
+                <p style="color: black;">San Antonio Spurs New Era 2025 Statement Edition </p>
+                 <h2 style="color: red;">Price 48$</h2>
+                <h1>Buy Now </h1>
+        </div>
+         </div>
+         
+         <div class="box-image">
+          <div class="image">
+          <img src="pic/basketball shirt/cap4.png" width="200px" >
+               <p style="color: black;">Orlando Magic New Era 2025 Statement Edition </p> 
+                 <h2 style="color: red;">Price 48$</h2>
+                <h1>Buy Now </h1>
+        </div>
+         </div>
+          </div> 
+        
+      <div class="go-up">
+        <a href="#top">Go to top ▲</a>
+
+      </div>
+
+
+      
+ 
+        
+
+
+    </div>
+         <div class="other-box">
+            <div class="text-box">
+              <h1>About us </h1>
+              <h4>Friendly service and quality products</h4>
+              <h4>Fast response</h4>
+              <h4>Quick Problem solving</h4>
+            </div>
+            <div class="text-box">
+              <h1>Products</h1>
+              <h4>Football accessories</h4>
+              <h4>Volleyball accessories</h4>
+              <h4>Basketball accessories</h4>
+            </div>
+            <div class="text-box">
+              <h1>Customer service </h1>
+              <h4>Contact us</h4>
+              <h4>Shipping information</h4>
+              <h4>Return and exchange policy</h4>
+            </div>
+            <div class="text-box">
+              <h1>Follow Us</h1>
+              <h4>Facebook:Kenzy sport store </h4>
+              <h4>Twitter:Kenzy sport store</h4>
+              <h4>Instagram:Kenzy sport store</h4>
+            </div>
+            
+      
+
+    </div>
+
+  </div> 
+  
+  <div class="copyright">
+    <hr color="white" width="100%">
+    <p style="color: rgb(255, 255, 255); text-align: center; ">
+© 2025 Kenzy store. All rights reserved.</p>
+  </div>
+    <br><br>
+          <marquee  
+  bgcolor="red" 
+  behavior="scroll" 
+  direction="left" 
+  style="position: fixed;
+  height: 30px;
+  color: white;bottom: 0;
+  left: 0; font-family: Koulen;" 
+
+  onmouseover="this.stop();"
+  onmouseout="this.start();">
+
+        បង្កើតដោយនិស្សិតឈ្មោះ​ មោគ​ សំណាង | បង្រៀនដោយលោកគ្រូ រី វិសាន
+        នៃវិទ្យាស្ថានស៊ីតិក | មុខវិជ្ជា Web Development | ក្រុម SW34 | ឆ្នាំទី១ |
+        ឆមាស ២ | ជំនាន់ទី ២៣ | Project Final  (Sport store)
+
+ </marquee>
+  </body>
+</html>
